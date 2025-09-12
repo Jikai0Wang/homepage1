@@ -12,5 +12,6 @@ My primary research lies in the field of large language models (LLMs), more spec
 
 Publications
 ------
-
+EMNLP 2025 | **Alignment-Augmented Speculative Decoding with Alignment Sampling and Conditional Verification**
+**Jikai Wang**, Zhenxu Tian, Juntao Li, Qingrong Xia, Xinyu Duan, Zhefeng Wang, Baoxing Huai, Min Zhang
 
