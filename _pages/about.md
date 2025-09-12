@@ -9,8 +9,8 @@ redirect_from:
 ---
 
 About Me
-======
-Hello, I am Jikai Wang(王纪凯), a third year master student at Key Laboratory of Data Intelligence and Advanced Computing of Soochow University, under the supervision of [Prof. Juntao Li](https://lijuntaopku.github.io/) and [Prof. Min Zhang](https://zhangmin-nlp-ai.github.io/).
+------
+<span style="font-size: 0.9em;"> Hello, I am Jikai Wang(王纪凯), a third year master student at Key Laboratory of Data Intelligence and Advanced Computing of Soochow University, under the supervision of [Prof. Juntao Li](https://lijuntaopku.github.io/) and [Prof. Min Zhang](https://zhangmin-nlp-ai.github.io/).
 
 Before this, I received my Bachelor’s degree (2019-2023, computer science) from Soochow University.
 
@@ -18,35 +18,35 @@ At present, I am working as a research intern at [Meituan](https://www.meituan.c
 
 My primary research lies in the field of large language models (LLMs), more specifically in the design and development of algorithms for efficient inference.
 
-Contact: risus254@gmail.com.
+Contact: risus254@gmail.com. </span>
 
 Publications
 ------
-**EMNLP 2025** \| Alignment-Augmented Speculative Decoding with Alignment Sampling and Conditional Verification [[📄Paper](https://arxiv.org/abs/2505.13204)]
+&#9723; **EMNLP 2025** \| Alignment-Augmented Speculative Decoding with Alignment Sampling and Conditional Verification [[📄Paper](https://arxiv.org/abs/2505.13204)]
 
-<span style="font-size: 0.9em;"> **Jikai Wang**, Zhenxu Tian, Juntao Li, Qingrong Xia, Xinyu Duan, Zhefeng Wang, Baoxing Huai, Min Zhang </span>
+<span style="font-size: 0.8em;"> **Jikai Wang**, Zhenxu Tian, Juntao Li, Qingrong Xia, Xinyu Duan, Zhefeng Wang, Baoxing Huai, Min Zhang </span>
 
-**TACL 2025/ACL 2025** \| OPT-Tree: Speculative Decoding with Adaptive Draft Tree Structure [[📄Paper](https://direct.mit.edu/tacl/article/doi/10.1162/tacl_a_00735/128189/OPT-Tree-Speculative-Decoding-with-Adaptive-Draft)] [[📊Code](https://github.com/Jikai0Wang/OPT-Tree)]
+&#9723; **TACL 2025/ACL 2025** \| OPT-Tree: Speculative Decoding with Adaptive Draft Tree Structure [[📄Paper](https://direct.mit.edu/tacl/article/doi/10.1162/tacl_a_00735/128189/OPT-Tree-Speculative-Decoding-with-Adaptive-Draft)] [[📊Code](https://github.com/Jikai0Wang/OPT-Tree)]
 
-<span style="font-size: 0.9em;"> **Jikai Wang**, Yi Su, Juntao Li, Qingrong Xia, Zi Ye, Xinyu Duan, Zhefeng Wang, Min Zhang </span>
+<span style="font-size: 0.8em;"> **Jikai Wang**, Yi Su, Juntao Li, Qingrong Xia, Zi Ye, Xinyu Duan, Zhefeng Wang, Min Zhang </span>
 
-**ACML 2024 (Long Oral)** \| When and How to Grow? On Efficient Pre-training via Model Growth [[📄Paper](https://proceedings.mlr.press/v260/wang25a.html)]
+ &#9723; **ACML 2024 (Long Oral)** \| When and How to Grow? On Efficient Pre-training via Model Growth [[📄Paper](https://proceedings.mlr.press/v260/wang25a.html)]
 
 **Jikai Wang**, Juntao Li, Zechang Li, Qingrong Xia, Xinyu Duan, Zhefeng Wang, Baoxing Huai, Min Zhang
 
-**ACL 2023** \| Early Exit with Disentangled Representation and Equiangular Tight Frame [[📄Paper](https://aclanthology.org/2023.findings-acl.889/)][[📊Code](https://github.com/Jikai0Wang/DREE)]
+&#9723; **ACL 2023** \| Early Exit with Disentangled Representation and Equiangular Tight Frame [[📄Paper](https://aclanthology.org/2023.findings-acl.889/)][[📊Code](https://github.com/Jikai0Wang/DREE)]
 
 Yixin Ji*, <strong>Jikai Wang*</strong>, Juntao Li, Qiang Chen, Wenliang Chen, Min Zhang
 
-**Arxiv 2025** \| Efficient Reasoning for LLMs Through Speculative Chain-of-Thought [[📄Paper](https://arxiv.org/abs/2504.19095)][[📊Code](https://github.com/Jikai0Wang/Speculative_CoT)]
+&#9723; **Arxiv 2025** \| Efficient Reasoning for LLMs Through Speculative Chain-of-Thought [[📄Paper](https://arxiv.org/abs/2504.19095)][[📊Code](https://github.com/Jikai0Wang/Speculative_CoT)]
 
 **Jikai Wang**, Juntao Li, Jianye Hou, Bowen Yan, Lijun Wu, Min Zhang
 
-**EMNLP 2023** \| Isotropic Representation Can Improve Zero-Shot Cross-Lingual Transfer on Multilingual Language Models [[📄Paper](https://aclanthology.org/2023.findings-emnlp.545/)]
+&#9723; **EMNLP 2023** \| Isotropic Representation Can Improve Zero-Shot Cross-Lingual Transfer on Multilingual Language Models [[📄Paper](https://aclanthology.org/2023.findings-emnlp.545/)]
 
 Yixin Ji, **Jikai Wang**, Juntao Li, Hai Ye, Min Zhang
 
-**Arxiv 2024** \| OpenBA-V2: Reaching 77.3% High Compression Ratio with Fast Multi-stage Pruning [[📄Paper](https://arxiv.org/abs/2405.05957)]
+&#9723; **Arxiv 2024** \| OpenBA-V2: Reaching 77.3% High Compression Ratio with Fast Multi-stage Pruning [[📄Paper](https://arxiv.org/abs/2405.05957)]
 
 Dan Qiao, Yi Su, Pinzheng Wang, Jing Ye, Wenjing Xie, Yuechi Zhou, Yuyang Ding, Zecheng Tang, **Jikai Wang**, Yixin Ji, Yue Wang, Pei Guo, Zechen Sun, Zikang Zhang, Juntao Li, Pingfu Chao, Wenliang Chen, Guohong Fu, Guodong Zhou, Qiaoming Zhu, Min Zhang
 
