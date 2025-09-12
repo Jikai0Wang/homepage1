@@ -19,6 +19,7 @@ About Me
 Educations
 ------
 <span style="font-size: 0.9em;">&#9723; 2019.09 - 2023.06, Bachelor, Institute of Computer Science and Technology, Soochow University, Suzhou.</span>
+
 <span style="font-size: 0.9em;">&#9723; 2023.06 - current, Second-year Master, Artificial Intelligence Research Institute, Soochow University, Suzhou.</span>
 
 
