@@ -1,3 +1,12 @@
+---
+permalink: /
+title: ""
+author_profile: true
+redirect_from: 
+  - /about/
+  - /about.html
+---
+
 About Me
 ======
 Hello, I am Jikai Wang(王纪凯), a third year master student at Key Laboratory of Data Intelligence and Advanced Computing of Soochow University, under the supervision of [Prof. Juntao Li](https://lijuntaopku.github.io/) and [Prof. Min Zhang](https://zhangmin-nlp-ai.github.io/).
