@@ -24,11 +24,11 @@ Publications
 ------
 **EMNLP 2025** \| Alignment-Augmented Speculative Decoding with Alignment Sampling and Conditional Verification [[📄Paper](https://arxiv.org/abs/2505.13204)]
 
-<span style="font-size: 0.8em;"> **Jikai Wang**, Zhenxu Tian, Juntao Li, Qingrong Xia, Xinyu Duan, Zhefeng Wang, Baoxing Huai, Min Zhang </span>
+<span style="font-size: 0.9em;"> **Jikai Wang**, Zhenxu Tian, Juntao Li, Qingrong Xia, Xinyu Duan, Zhefeng Wang, Baoxing Huai, Min Zhang </span>
 
 **TACL 2025/ACL 2025** \| OPT-Tree: Speculative Decoding with Adaptive Draft Tree Structure [[📄Paper](https://direct.mit.edu/tacl/article/doi/10.1162/tacl_a_00735/128189/OPT-Tree-Speculative-Decoding-with-Adaptive-Draft)] [[📊Code](https://github.com/Jikai0Wang/OPT-Tree)]
 
-**Jikai Wang**, Yi Su, Juntao Li, Qingrong Xia, Zi Ye, Xinyu Duan, Zhefeng Wang, Min Zhang
+<span style="font-size: 0.9em;"> **Jikai Wang**, Yi Su, Juntao Li, Qingrong Xia, Zi Ye, Xinyu Duan, Zhefeng Wang, Min Zhang </span>
 
 **ACML 2024 (Long Oral)** \| When and How to Grow? On Efficient Pre-training via Model Growth [[📄Paper](https://proceedings.mlr.press/v260/wang25a.html)]
 
@@ -46,7 +46,7 @@ Yixin Ji*, <strong>Jikai Wang*</strong>, Juntao Li, Qiang Chen, Wenliang Chen, M
 
 Yixin Ji, **Jikai Wang**, Juntao Li, Hai Ye, Min Zhang
 
-**Arxiv 2024** \| OpenBA-V2: Reaching 77.3% High Compression Ratio with Fast Multi-stage Pruning [[📄Paper](https://arxiv.org/abs/2405.05957)
+**Arxiv 2024** \| OpenBA-V2: Reaching 77.3% High Compression Ratio with Fast Multi-stage Pruning [[📄Paper](https://arxiv.org/abs/2405.05957)]
 
 Dan Qiao, Yi Su, Pinzheng Wang, Jing Ye, Wenjing Xie, Yuechi Zhou, Yuyang Ding, Zecheng Tang, **Jikai Wang**, Yixin Ji, Yue Wang, Pei Guo, Zechen Sun, Zikang Zhang, Juntao Li, Pingfu Chao, Wenliang Chen, Guohong Fu, Guodong Zhou, Qiaoming Zhu, Min Zhang
 
