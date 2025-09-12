@@ -42,5 +42,12 @@ Yixin Ji*, <strong>Jikai Wang*</strong>, Juntao Li, Qiang Chen, Wenliang Chen, M
 
 **Jikai Wang**, Juntao Li, Jianye Hou, Bowen Yan, Lijun Wu, Min Zhang
 
+**EMNLP 2023** \| Isotropic Representation Can Improve Zero-Shot Cross-Lingual Transfer on Multilingual Language Models [[📄Paper](https://aclanthology.org/2023.findings-emnlp.545/)]
+
+Yixin Ji, **Jikai Wang**, Juntao Li, Hai Ye, Min Zhang
+
+**Arxiv 2024** \| OpenBA-V2: Reaching 77.3% High Compression Ratio with Fast Multi-stage Pruning [[📄Paper](https://arxiv.org/abs/2405.05957)
+
+Dan Qiao, Yi Su, Pinzheng Wang, Jing Ye, Wenjing Xie, Yuechi Zhou, Yuyang Ding, Zecheng Tang, **Jikai Wang**, Yixin Ji, Yue Wang, Pei Guo, Zechen Sun, Zikang Zhang, Juntao Li, Pingfu Chao, Wenliang Chen, Guohong Fu, Guodong Zhou, Qiaoming Zhu, Min Zhang
 
 
