@@ -24,7 +24,7 @@ Publications
 ------
 **EMNLP 2025** \| Alignment-Augmented Speculative Decoding with Alignment Sampling and Conditional Verification [[📄Paper](https://arxiv.org/abs/2505.13204)]
 
-**Jikai Wang**, Zhenxu Tian, Juntao Li, Qingrong Xia, Xinyu Duan, Zhefeng Wang, Baoxing Huai, Min Zhang
+<span style="font-size: 0.8em;"> **Jikai Wang**, Zhenxu Tian, Juntao Li, Qingrong Xia, Xinyu Duan, Zhefeng Wang, Baoxing Huai, Min Zhang </span>
 
 **TACL 2025/ACL 2025** \| OPT-Tree: Speculative Decoding with Adaptive Draft Tree Structure [[📄Paper](https://direct.mit.edu/tacl/article/doi/10.1162/tacl_a_00735/128189/OPT-Tree-Speculative-Decoding-with-Adaptive-Draft)] [[📊Code](https://github.com/Jikai0Wang/OPT-Tree)]
 
