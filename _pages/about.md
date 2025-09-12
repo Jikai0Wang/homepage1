@@ -18,8 +18,8 @@ About Me
 
 Educations
 ------
-<span style="font-size: 0.9em; line-height: 1">&#9723; 2019.09 - 2023.06 \| Bachelor, Institute of Computer Science and Technology, Soochow University, Suzhou.</span>  
-<span style="font-size: 0.9em; line-height: 1">&#9723; 2023.06 - Current \| Third-year Master, Artificial Intelligence Research Institute, Soochow University, Suzhou.</span>
+<span style="font-size: 0.9em; line-height: 1.2">&#9723; 2019.09 - 2023.06 \| Bachelor, Institute of Computer Science and Technology, Soochow University, Suzhou.</span>  
+<span style="font-size: 0.9em; line-height: 1.2">&#9723; 2023.06 - Current \| Third-year Master, Artificial Intelligence Research Institute, Soochow University, Suzhou.</span>
 
 
 Publications
@@ -47,9 +47,8 @@ Publications
 
 Internships
 ------
-<span style="font-size: 0.9em;">&#9723; 2024.08 - 2025.01 \| Huawei Cloud System AI Innovation Lab, Hangzhou, China.</span>
-
-<span style="font-size: 0.9em;">&#9723; 2025.07 - Current \| Meituan's Core Local Business Computing Platform, Shanghai, China.</span>
+<span style="font-size: 0.9em; line-height: 1.2">&#9723; 2024.08 - 2025.01 \| Huawei Cloud System AI Innovation Lab, Hangzhou, China.</span>  
+<span style="font-size: 0.9em; line-height: 1.2">&#9723; 2025.07 - Current \| Meituan's Core Local Business Computing Platform, Shanghai, China.</span>
 
 
 
