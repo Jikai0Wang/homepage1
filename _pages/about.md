@@ -12,6 +12,12 @@ My primary research lies in the field of large language models (LLMs), more spec
 
 Publications
 ------
-EMNLP 2025 | **Alignment-Augmented Speculative Decoding with Alignment Sampling and Conditional Verification**
+**EMNLP 2025** | **Alignment-Augmented Speculative Decoding with Alignment Sampling and Conditional Verification** [📄 Paper](https://arxiv.org/abs/2505.13204)
+
 **Jikai Wang**, Zhenxu Tian, Juntao Li, Qingrong Xia, Xinyu Duan, Zhefeng Wang, Baoxing Huai, Min Zhang
 
+
+
+**TACL 2025/ACL 2025** | **OPT-Tree: Speculative Decoding with Adaptive Draft Tree Structure** [📄 Paper](https://direct.mit.edu/tacl/article/doi/10.1162/tacl_a_00735/128189/OPT-Tree-Speculative-Decoding-with-Adaptive-Draft) • [📊 Code](https://github.com/Jikai0Wang/OPT-Tree)
+
+**Jikai Wang**, Yi Su, Juntao Li, Qingrong Xia, Zi Ye, Xinyu Duan, Zhefeng Wang, Min Zhang
