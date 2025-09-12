@@ -42,9 +42,9 @@ Publications
 
 Internships
 ------
-<span style="font-size: 0.9em;">&#9723; 2024.08 - 2025.01, Huawei Cloud System AI Innovation Lab, Hangzhou, China.
+<span style="font-size: 0.9em;">&#9723; 2024.08 - 2025.01, Huawei Cloud System AI Innovation Lab, Hangzhou, China.</span>
 
-&#9723; 2025.07 - Current, Meituan's Core Local Business Computing Platform, Shanghai, China.</span>
+<span style="font-size: 0.9em;">&#9723; 2025.07 - Current, Meituan's Core Local Business Computing Platform, Shanghai, China.</span>
 
 
 
