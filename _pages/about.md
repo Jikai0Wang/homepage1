@@ -14,7 +14,7 @@ About Me
 <span style="font-size: 0.9em;">At present, I am working as a research intern at [Meituan](https://www.meituan.com/). </span>  
 <span style="font-size: 0.9em;">My primary research lies in the field of large language models (LLMs), more specifically in the design and development of algorithms for efficient inference. </span>
 
-<span style="font-size: 0.9em;">Contact: risus254@gmail.com. </span>
+<span style="font-size: 0.9em;">**Contact:** risus254@gmail.com. </span>
 
 Educations
 ------
