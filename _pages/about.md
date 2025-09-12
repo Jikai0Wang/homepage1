@@ -37,7 +37,7 @@ Publications
 <span style="font-size: 0.9em;">&#9723; **EMNLP 2023** \| Isotropic Representation Can Improve Zero-Shot Cross-Lingual Transfer on Multilingual Language Models [[📄Paper](https://aclanthology.org/2023.findings-emnlp.545/)]</span>  
 <span style="font-size: 0.8em;">Yixin Ji, **Jikai Wang**, Juntao Li, Hai Ye, Min Zhang</span>
 
-<span style="font-size: 0.9em;">&#9723; **Arxiv 2024** \| OpenBA-V2: Reaching 77.3% High Compression Ratio with Fast Multi-stage Pruning [[📄Paper](https://arxiv.org/abs/2405.05957)]</span>  
+<span style="font-size: 0.9em;">&#9723; **Arxiv 2024** \| OpenBA-V2: Reaching 77.3% High Compression Ratio with Fast Multi-stage Pruning [[📄Paper](https://arxiv.org/abs/2405.05957)][[📊Code](https://github.com/OpenNLG/OpenBA-v2)]</span>  
 <span style="font-size: 0.8em;">Dan Qiao, Yi Su, Pinzheng Wang, Jing Ye, Wenjing Xie, Yuechi Zhou, Yuyang Ding, Zecheng Tang, **Jikai Wang**, Yixin Ji, Yue Wang, Pei Guo, Zechen Sun, Zikang Zhang, Juntao Li, Pingfu Chao, Wenliang Chen, Guohong Fu, Guodong Zhou, Qiaoming Zhu, Min Zhang</span>
 
 Internships
