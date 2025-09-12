@@ -31,6 +31,7 @@ Publications
 
 **Jikai Wang**, Yi Su, Juntao Li, Qingrong Xia, Zi Ye, Xinyu Duan, Zhefeng Wang, Min Zhang
 
+
 **ACML 2024 (Long Oral)** | **When and How to Grow? On Efficient Pre-training via Model Growth** [📄 Paper](https://proceedings.mlr.press/v260/wang25a.html)
 
 **Jikai Wang**, Juntao Li, Zechang Li, Qingrong Xia, Xinyu Duan, Zhefeng Wang, Baoxing Huai, Min Zhang
