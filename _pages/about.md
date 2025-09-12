@@ -10,15 +10,15 @@ redirect_from:
 
 About Me
 ------
-<span style="font-size: 0.9em;"> Hello, I am Jikai Wang (王纪凯), a third year master student at Key Laboratory of Data Intelligence and Advanced Computing of Soochow University, under the supervision of [Prof. Juntao Li](https://lijuntaopku.github.io/) and [Prof. Min Zhang](https://zhangmin-nlp-ai.github.io/).
+<span style="font-size: 0.9em;">Hello, I am Jikai Wang (王纪凯), a third year master student at Key Laboratory of Data Intelligence and Advanced Computing of Soochow University, under the supervision of [Prof. Juntao Li] </span>(https://lijuntaopku.github.io/) and [Prof. Min Zhang](https://zhangmin-nlp-ai.github.io/).
 
-Before this, I received my Bachelor’s degree (2019-2023, computer science) from Soochow University.
+<span style="font-size: 0.9em;">Before this, I received my Bachelor’s degree (2019-2023, computer science) from Soochow University. </span>
 
-At present, I am working as a research intern at [Meituan](https://www.meituan.com/).
+<span style="font-size: 0.9em;">At present, I am working as a research intern at [Meituan](https://www.meituan.com/). </span>
 
-My primary research lies in the field of large language models (LLMs), more specifically in the design and development of algorithms for efficient inference.
+<span style="font-size: 0.9em;">My primary research lies in the field of large language models (LLMs), more specifically in the design and development of algorithms for efficient inference. </span>
 
-Contact: risus254@gmail.com. </span>
+<span style="font-size: 0.9em;">Contact: risus254@gmail.com. </span>
 
 Publications
 ------
