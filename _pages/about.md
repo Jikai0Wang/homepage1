@@ -20,7 +20,7 @@ Experience
 ------
 <span style="font-size: 0.9em; line-height: 1.2">&#9723; 2024.08 - 2025.01 | Research Intern, Huawei Cloud System AI Innovation Lab, Hangzhou, China.</span>  
 <span style="font-size: 0.9em; line-height: 1.2">&#9723; 2025.07 - 2026.06 | Research Intern, Core Local Business Computing Platform, Meituan, Shanghai, China.</span>  
-<span style="font-size: 0.9em; line-height: 1.2">&#9723; 2026.06 - Present | Core Local Business Computing Platform, Meituan, Shanghai, China.</span>
+<span style="font-size: 0.9em; line-height: 1.2">&#9723; 2026.06 - Present | Core Local Commerce Computing Platform, Meituan, Shanghai, China.</span>
 
 Educations
 ------
