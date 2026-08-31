@@ -21,14 +21,6 @@ redirect_from:
     </div>
   </section>
 
-  <section class="home-block" id="news" aria-labelledby="news-title">
-    <h2 id="news-title">News</h2>
-    <ul class="news-list">
-      <li><time>2026.08</time><span>Our work <a href="https://arxiv.org/abs/2512.21911"><em>Accelerate Speculative Decoding with Sparse Computation in Verification</em></a> is accepted by <strong>EMNLP 2026</strong>.</span></li>
-      <li><time>2026.06</time><span>I joined the Core Local Commerce Computing Platform at Meituan in Shanghai.</span></li>
-    </ul>
-  </section>
-
   <section class="home-block" id="publications" aria-labelledby="publications-title">
     <div class="block-heading">
       <h2 id="publications-title">Selected Publications</h2>
@@ -138,6 +130,15 @@ redirect_from:
       <article class="record-card">
         <div><h3>B.S. in Computer Science</h3><p>School of Computer Science and Technology, Soochow University</p></div>
         <time>2019.09 — 2023.06</time>
+      </article>
+    </div>
+  </section>
+
+  <section class="home-block" id="honors" aria-labelledby="honors-title">
+    <h2 id="honors-title">Honors &amp; Awards</h2>
+    <div class="record-list">
+      <article class="record-card award-card">
+        <div><h3>National Scholarship for Graduate Students</h3><p>Soochow University</p></div>
       </article>
     </div>
   </section>
