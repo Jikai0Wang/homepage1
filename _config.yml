@@ -12,10 +12,10 @@ site_theme               : "default"
 title                    : "Jikai Wang"
 title_separator          : "-"
 name                     : &name "Jikai Wang"
-description              : &description "personal description"
+description              : &description "Jikai Wang is an LLM systems researcher focused on efficient inference, speculative decoding, and efficient reasoning."
 url                      : https://Jikai0Wang.github.io # the base hostname & protocol for your site e.g. "https://Jikai0Wang.github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "Jikai0Wang/Jikai0Wang.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -25,9 +25,9 @@ author:
   avatar           : "4ef03e3f-b032-44f3-9aff-8fe825c937d4.png"
   name             : "Jikai Wang (王纪凯)"
   pronouns         :  
-  bio              : "Master's Degree Student"
-  location         : "China"
-  employer         : "Soochow University"
+  bio              : "LLM Inference Researcher"
+  location         : "Shanghai, China"
+  employer         : "Meituan"
   uri              : # URL
   email            : "risus254@gmail.com" 
 
@@ -121,7 +121,7 @@ staticman:
       options:
         format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
-  hide                   : false     # change to true to hide the RSS feed in the footer
+  hide                   : true      # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
 
 
@@ -140,13 +140,15 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 :  # Social media default site image
-og_description           :  # Social media default site image description
+og_description           : "LLM systems research by Jikai Wang — efficient inference, speculative decoding, and efficient reasoning."
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : Person
+  name                   : "Jikai Wang"
+  links:
+    - "https://github.com/Jikai0Wang"
+    - "https://scholar.google.com/citations?user=p2tI3_8AAAAJ"
 
 
 # Analytics
