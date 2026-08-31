@@ -138,7 +138,7 @@ redirect_from:
     <h2 id="honors-title">Honors &amp; Awards</h2>
     <div class="record-list">
       <article class="record-card award-card">
-        <div><h3>National Scholarship for Graduate Students</h3><p>Soochow University</p></div>
+        <div><h3>National Scholarship</h3><p>Soochow University</p></div>
       </article>
     </div>
   </section>
